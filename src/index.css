@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* font */
+  --font-primary: "IBM Plex Sans", serif;
+
+  /* Color */
+  --color-mainHover: #66E2DC;
+  --color-subHover: #FFB964;
+  --color-cardBg: #FA7453;
+  --color-body: #191826;
+  --color-bg: #FCFAF9;
+
+  /* Spacing */
+  --spacing-maxContent: 1300px;
+}
+
+/*========== Typography ===========*/
+
+body {
+  color: var(--color-body);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  line-height: 1.5;
+  background: var(--color-bg);
+
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3{
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+@layer components {
+    /* btn */
+  .btn-primary {
+    @apply w-full rounded-2xl py-3 bg-body text-bg font-bold flex justify-center items-center gap-2 cursor-pointer
+  }
+  .btn-primary:hover {
+    @apply bg-mainHover text-body transition-colors duration-300
+  }
+  .btn-secondary {
+    @apply w-full rounded-2xl py-4 bg-bg text-body font-bold flex justify-center items-center gap-2 cursor-pointer
+  }
+  .btn-secondary:hover {
+    @apply bg-subHover transition-colors duration-300
+  }
+  
+}
+
+
+

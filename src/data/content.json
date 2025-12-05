@@ -1,0 +1,10 @@
+{
+    "heroTitle": "We make your music sound extraordinary.",
+    "heroIntro": "A system audio equalizer specifically designed for Android and iOS. Freely tune the way your music sounds with a professional grade parametric EQ & volume mixer. Control bass, mids, treble, gain control, reverb, and more!",
+    "featureTitle": "Premium EQ",
+    "featureIntro": "Get expert-level control with a robust equalizer, volume mixer, and spatial audio. Take your listening experience to a whole new level and access all our incredible features!",
+    "featurePrice": "<span className='text-bold text-[84px]'>$4</span> / month",
+    "iosBtn": "iOS Download",
+    "AndroidBtn": "Android Download",
+    "copyRight": "All rights reserved © Equalizer 2021 Have any problems? Contact us via social media or email us at equalizer@example.com"
+}
